@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy<2.0.0
+psycopg2-binary
+python-dotenv
+streamlit-option-menu
+SQLAlchemy
+pymongo
+tensorflow-cpu==2.16.2
+joblib
+altair
+scikit-learn
+folium
+streamlit-folium
+toml
+plotly

@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtualenv
+venv/
+ENV/
+env/
+.env
+.venv
+
+# Streamlit secrets (crucial to ignore)
+.streamlit/secrets.toml
+
+# IDEs
+.vscode/
+.idea/
+
+# OS specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Buffer files (generated locally during ingestion)
+buffer_predicciones*.csv
